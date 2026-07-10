@@ -1,24 +1,10 @@
-# 🚀 Detecção de Anomalias em Transações Usando Python
 
-![Python](https://img.shields.io/badge/python-3.14-blue?logo=python)
-![Google Colab](https://img.shields.io/badge/Google_Colab-available-yellow?logo=googlecolab)
-![Build](https://img.shields.io/badge/build-success-success)
-![Status](https://img.shields.io/badge/status-concluído-brightgreen)
-![GitHub last commit](https://img.shields.io/github/last-commit/cristianorr38/Deteccao-Anomalias-Transacoes-Python)
-
-![GitHub Stars](https://img.shields.io/github/stars/cristianorr38/Deteccao-Anomalias-Transacoes-Python)
-![GitHub forks](https://img.shields.io/github/forks/cristianorr38/Deteccao-Anomalias-Transacoes-Python?style=social)
-![Versão](https://img.shields.io/badge/release-v1.0.0-lightgray)
-![Licença](https://img.shields.io/badge/licença-MIT-lightgray)
-
----
-
-## 📌 Objetivo do Projeto
+##  Objetivo do Projeto
 Desenvolver um modelo robusto de **machine learning** capaz de identificar transações fraudulentas em cartões de crédito, minimizando falsos negativos e maximizando a segurança.
 
 ---
 
-## 🛠️ Metodologia
+##  Metodologia
 
 1. **Carregamento de Dados**: Dataset `creditcard.csv` com features anonimizadas e rótulo `Class`.
 2. **Análise Exploratória (EDA)**: Identificação do desbalanceamento extremo entre classes.
@@ -37,7 +23,7 @@ Desenvolver um modelo robusto de **machine learning** capaz de identificar trans
 
 ---
 
-## 📊 Resultados
+##  Resultados
 
 - **Recall (fraude): 1.00**
 - **Precisão (fraude): 1.00**
@@ -120,21 +106,13 @@ O script irá carregar os dados, realizar engenharia de features, otimizar hiper
 ## 📦 Release Notes - v1.0.0
 
 ### 🎯 Título
-
-Versão Final - Deteccao-Anomalias-Transacoes-Python
+ Deteccao-Anomalias-Transacoes-Python
 
 ### 👨‍💻 Autor
 
-Cristiano Rodrigues Rosa
+Marco Aurelio de Barros
 
 ### 📝 Descrição
 
-Esta é a primeira versão oficial do projeto **Desafio DIO - Detecção de Anomalias em Transações Financeiras**.  
-O projeto foi desenvolvido utilizando **Google Colab**, com documentação completa no **GitHub**.
+Esta a versão do projeto **Desafio DIO - Detecção de Anomalias em Transações Financeiras**.  
 
----
-
-## 📜 Licença
-
-Este projeto está licenciado sob a **MIT License**.  
-Sinta-se livre para usar, modificar e compartilhar, mantendo os créditos ao autor.
