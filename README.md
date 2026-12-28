@@ -112,6 +112,8 @@ O script irá carregar os dados, realizar engenharia de features, otimizar hiper
 
 Marco Aurelio de Barros
 
+Revisão: Mateus da  Silva 
+
 ### 📝 Descrição
 
 Esta a versão do projeto **Desafio DIO - Detecção de Anomalias em Transações Financeiras**.  
